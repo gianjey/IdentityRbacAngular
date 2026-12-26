@@ -31,9 +31,9 @@ import { Errors, Pager, Search } from '../../shared/widgets';
             <td>{{ group.name }}</td>
             <td>{{ group.description }}</td>
             <td class="elenco-azioni">
-              <a [routerLink]="['/groups', group.id, 'edit']">Edit</a> |
-              <a [routerLink]="['/groups', group.id]">Details</a> |
-              <a [routerLink]="['/groups', group.id, 'delete']">Delete</a>
+              <a class="btn btn-sm btn-outline-primary ms-1" [routerLink]="['/groups', group.id, 'edit']">Edit</a>
+              <a class="btn btn-sm btn-outline-secondary ms-1" [routerLink]="['/groups', group.id]">Details</a>
+              <a class="btn btn-sm btn-outline-danger ms-1" [routerLink]="['/groups', group.id, 'delete']">Delete</a>
             </td>
           </tr>
         }
@@ -81,7 +81,7 @@ export class GroupsList {
         </div>
       </div>
     }
-    <p class="mt-3"><a routerLink="/groups">Back to List</a></p>
+    <p class="mt-3"><a class="btn btn-outline-secondary" routerLink="/groups">Back to List</a></p>
   `,
 })
 export class GroupEdit {
@@ -173,11 +173,11 @@ export class GroupEdit {
         </dd>
       </dl>
       @if (confirmDelete) {
-        <button type="button" class="btn btn-danger" [disabled]="busy()" (click)="remove(g.id)">Delete</button>
+        <button type="button" class="btn btn-danger me-1" [disabled]="busy()" (click)="remove(g.id)">Delete</button>
       } @else {
-        <a [routerLink]="['/groups', g.id, 'edit']">Edit</a>
+        <a class="btn btn-primary me-1" [routerLink]="['/groups', g.id, 'edit']">Edit</a>
       }
-      | <a routerLink="/groups">Back to List</a>
+      <a class="btn btn-outline-secondary" routerLink="/groups">Back to List</a>
     }
   `,
 })

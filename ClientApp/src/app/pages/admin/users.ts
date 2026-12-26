@@ -33,9 +33,9 @@ import { Errors, Pager, Search } from '../../shared/widgets';
             <td>{{ user.name }}</td>
             <td>{{ user.surName }}</td>
             <td class="elenco-azioni">
-              <a [routerLink]="['/users', user.id, 'edit']">Edit</a> |
-              <a [routerLink]="['/users', user.id]">Details</a> |
-              <a [routerLink]="['/users', user.id, 'delete']">Delete</a>
+              <a class="btn btn-sm btn-outline-primary ms-1" [routerLink]="['/users', user.id, 'edit']">Edit</a>
+              <a class="btn btn-sm btn-outline-secondary ms-1" [routerLink]="['/users', user.id]">Details</a>
+              <a class="btn btn-sm btn-outline-danger ms-1" [routerLink]="['/users', user.id, 'delete']">Delete</a>
             </td>
           </tr>
         }
@@ -97,7 +97,7 @@ export class UsersList {
         </div>
       </div>
     }
-    <p class="mt-3"><a routerLink="/users">Back to List</a></p>
+    <p class="mt-3"><a class="btn btn-outline-secondary" routerLink="/users">Back to List</a></p>
   `,
 })
 export class UserEdit {
@@ -186,12 +186,12 @@ export class UserEdit {
         </dd>
       </dl>
       @if (confirmDelete) {
-        <button type="button" class="btn btn-danger" [disabled]="busy()" (click)="remove(u.id)">Delete</button>
+        <button type="button" class="btn btn-danger me-1" [disabled]="busy()" (click)="remove(u.id)">Delete</button>
       } @else {
-        <a [routerLink]="['/users', u.id, 'edit']">Edit</a> |
-        <a routerLink="/account/forgot-password" [queryParams]="{ email: u.email }">Reset password</a>
+        <a class="btn btn-primary me-1" [routerLink]="['/users', u.id, 'edit']">Edit</a>
+        <a class="btn btn-outline-secondary me-1" routerLink="/account/forgot-password" [queryParams]="{ email: u.email }">Reset password</a>
       }
-      | <a routerLink="/users">Back to List</a>
+      <a class="btn btn-outline-secondary" routerLink="/users">Back to List</a>
     }
   `,
 })

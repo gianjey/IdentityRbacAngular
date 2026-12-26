@@ -60,7 +60,7 @@ export class Contact {}
   template: `
     <h1 class="text-danger">403</h1>
     <p class="lead">You do not have the privilege required to open this page.</p>
-    <p><a routerLink="/">Back to Home</a></p>
+    <p><a class="btn btn-outline-secondary" routerLink="/">Back to Home</a></p>
   `,
 })
 export class Forbidden {}
@@ -70,7 +70,7 @@ export class Forbidden {}
   template: `
     <h1 class="text-danger">404</h1>
     <p class="lead">The page or the item you asked for does not exist.</p>
-    <p><a routerLink="/">Back to Home</a></p>
+    <p><a class="btn btn-outline-secondary" routerLink="/">Back to Home</a></p>
   `,
 })
 export class NotFound {}

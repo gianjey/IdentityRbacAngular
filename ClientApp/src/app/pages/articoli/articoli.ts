@@ -35,11 +35,11 @@ import { Errors, Pager, Search } from '../../shared/widgets';
             <td>{{ articolo.testo }}</td>
             <td class="elenco-azioni">
               @if (auth.hasAny('Articolo_Edit')) {
-                <a [routerLink]="['/articoli', articolo.id, 'edit']">Edit</a> |
+                <a class="btn btn-sm btn-outline-primary ms-1" [routerLink]="['/articoli', articolo.id, 'edit']">Edit</a>
               }
-              <a [routerLink]="['/articoli', articolo.id]">Details</a>
+              <a class="btn btn-sm btn-outline-secondary ms-1" [routerLink]="['/articoli', articolo.id]">Details</a>
               @if (auth.hasAny('Articolo_Delete')) {
-                | <a [routerLink]="['/articoli', articolo.id, 'delete']">Delete</a>
+                <a class="btn btn-sm btn-outline-danger ms-1" [routerLink]="['/articoli', articolo.id, 'delete']">Delete</a>
               }
             </td>
           </tr>
@@ -79,7 +79,7 @@ export class ArticoliList {
         </div>
       </div>
     }
-    <p class="mt-3"><a routerLink="/articoli">Back to List</a></p>
+    <p class="mt-3"><a class="btn btn-outline-secondary" routerLink="/articoli">Back to List</a></p>
   `,
 })
 export class ArticoloEdit {
@@ -133,11 +133,11 @@ export class ArticoloEdit {
         <dd class="col-sm-9">{{ a.testo }}</dd>
       </dl>
       @if (confirmDelete) {
-        <button type="button" class="btn btn-danger" [disabled]="busy()" (click)="remove(a.id)">Delete</button> |
+        <button type="button" class="btn btn-danger me-1" [disabled]="busy()" (click)="remove(a.id)">Delete</button>
       } @else if (auth.hasAny('Articolo_Edit')) {
-        <a [routerLink]="['/articoli', a.id, 'edit']">Edit</a> |
+        <a class="btn btn-primary me-1" [routerLink]="['/articoli', a.id, 'edit']">Edit</a>
       }
-      <a routerLink="/articoli">Back to List</a>
+      <a class="btn btn-outline-secondary" routerLink="/articoli">Back to List</a>
     }
   `,
 })

@@ -347,7 +347,7 @@ export class Manage {
           </div>
           <button type="submit" class="btn btn-primary" [disabled]="busy()">Change password</button>
         </form>
-        <p class="mt-3"><a routerLink="/manage">Back to your account</a></p>
+        <p class="mt-3"><a class="btn btn-outline-secondary" routerLink="/manage">Back to your account</a></p>
       </div>
     </div>
   `,
