@@ -5,7 +5,7 @@ Base per applicazioni con accesso basato sui ruoli (RBAC), divisa in due parti:
 - **`Api`**: API JSON in ASP.NET Core su .NET 10, senza MVC (minimal API), con ASP.NET Core Identity ed Entity Framework Core su SQL Server;
 - **`ClientApp`**: interfaccia in Angular 22 con Bootstrap 5.3.9.
 
-È la versione con client Angular di [IdentityRbacCore](https://github.com/gianjey/IdentityRbacCore) (ASP.NET Core MVC), che a sua volta deriva da [Identity2Rbac](https://github.com/gianjey/Identity2Rbac) (ASP.NET MVC 5).
+È la versione con client Angular di [IdentityRbacCore](https://github.com/gianjey/IdentityRbacCore) (ASP.NET Core MVC), che a sua volta deriva da [Identity2Rbac](https://github.com/gianjey/Identity2Rbac) (ASP.NET MVC 5). Lo stesso progetto esiste con client [React](https://github.com/gianjey/IdentityRbacReact) e [Vue](https://github.com/gianjey/IdentityRbacVue): le API sono identiche, cambia solo `ClientApp`.
 
 Un utente appartiene a uno o più **ruoli** (qui chiamati *gruppi*); ogni ruolo raccoglie dei **privilegi**; ogni chiamata alle API dichiara quale privilegio serve per eseguirla.
 
