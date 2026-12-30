@@ -281,6 +281,10 @@ Python 3 and `sqlcmd` are needed. The script changes the given database: it must
 
 **Client.** `npm test` in `ClientApp` runs 8 unit tests on the signed-in user and on the state of the lists.
 
+![Output of the client unit tests: 8 passed out of 8](docs/img/test-client.png)
+
+The picture is the run of 30 December 2026 on a copy of the repository, with Node.js 26.1 and the packages of `package-lock.json`: `npm test -- --watch=false --reporters=verbose`, 8 tests passed out of 8 (the build messages and the line with the local folder are cut). The names of the tests are in Italian.
+
 Result of 26 December 2026, with .NET 10.0.16, Angular 22.3, Node.js 24.17 and SQL Server 2019 LocalDB on a database created from scratch:
 
 - 157 API checks passed out of 157;

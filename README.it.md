@@ -281,6 +281,10 @@ Servono Python 3 e `sqlcmd`. Lo script modifica il database indicato: va usato s
 
 **Client.** `npm test` in `ClientApp` esegue 8 test unitari sull'utente collegato e sullo stato degli elenchi.
 
+![Output dei test unitari del client: 8 superati su 8](docs/img/test-client.png)
+
+L'immagine è l'esecuzione del 30 dicembre 2026 su una copia del repository, con Node.js 26.1 e i pacchetti di `package-lock.json`: `npm test -- --watch=false --reporters=verbose`, 8 test superati su 8 (i messaggi della compilazione e la riga con la cartella locale sono tagliati). I nomi dei test sono in italiano.
+
 Esito del 26 dicembre 2026, con .NET 10.0.16, Angular 22.3, Node.js 24.17 e SQL Server 2019 LocalDB su un database creato da zero:
 
 - 157 controlli delle API superati su 157;
